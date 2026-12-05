@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------
+# Swift Package Manager
+# ---------------------------------------------------------------
+.build/
+.swiftpm/
+/Packages/
+# Package.resolved is intentionally NOT ignored: this is an app,
+# so pinned dependency versions should be committed if any are added.
+
+# ---------------------------------------------------------------
+# Xcode (if the package is opened in Xcode or a project is generated)
+# ---------------------------------------------------------------
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.hmap
+*.moved-aside
+timeline.xctimeline
+playground.xcworkspace
+
+# ---------------------------------------------------------------
+# Build products / packaging output
+# (build_app.sh installs to /Applications, but ignore local copies)
+# ---------------------------------------------------------------
+*.app/
+*.dSYM/
+*.dSYM.zip
+*.dmg
+*.pkg
+*.zip
+*.xcarchive
+dist/
+build/
+
+# ---------------------------------------------------------------
+# macOS
+# ---------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+Icon?
+
+# ---------------------------------------------------------------
+# Editors / tools
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sourcekit-lsp/
+.claude/settings.local.json
+
+# ---------------------------------------------------------------
+# Secrets / local env
+# ---------------------------------------------------------------
+.env
+.env.*
